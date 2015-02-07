@@ -55,3 +55,4 @@ When User Submits and Mod Approves, UserCP shows as approved but not granted
 Submissions go to special section of ModCP for custom granting of EXP
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_complicated_exp_award_zpsojp2hdjb.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/auto_exp2_zpsyrng6c5b.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/all_exp_awarded_zpsukybuw2z.png)
