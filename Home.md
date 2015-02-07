@@ -56,3 +56,8 @@ Submissions go to special section of ModCP for custom granting of EXP
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_complicated_exp_award_zpsojp2hdjb.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/auto_exp2_zpsyrng6c5b.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/all_exp_awarded_zpsukybuw2z.png)
+
+## Improvements
+**V1** Usernames, ModCP user profile link
+
+**V2** Edit Categories, Modify EXP submission
