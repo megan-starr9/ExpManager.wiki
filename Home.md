@@ -23,3 +23,11 @@ Based on these properties, moderators can approve threads submitted by users to 
 
 ## Screenshots
 
+Plugin Options in AdminCP
+![](http://i61.photobucket.com/albums/h67/megan_starr9/admincp_plugin_zpsf14kscol.png)
+
+Additional Forum Setting in AdminCP
+![](http://i61.photobucket.com/albums/h67/megan_starr9/admincp_forum_zps28mzesga.png)
+
+Submission Dialog
+![](http://i61.photobucket.com/albums/h67/megan_starr9/submit_dialog_zpsk33rouux.png)
