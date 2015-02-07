@@ -61,3 +61,5 @@ Submissions go to special section of ModCP for custom granting of EXP
 **V1** Usernames, ModCP user profile link
 
 **V2** Edit Categories, Modify EXP submission, Mod Permission (Group specific)
+
+**Further on** Better Category management x.x
