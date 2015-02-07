@@ -31,3 +31,13 @@ Additional Forum Setting in AdminCP
 
 Submission Dialog
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/submit_dialog_zpsk33rouux.png)
+
+UserCP - View own submissions
+![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_submitted_zpsdohnpadr.png)
+
+ModCP - Approve/Deny Threads
+![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_submitted_zpsmttxyj2j.png)
+
+Thread Number for "Join a Group" was set to 1.  So, when single thread was approved, EXP was awarded
+![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_granted_zps7a6xejpe.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/auto_exp_zpsnp9sjx9n.png)
