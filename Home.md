@@ -32,6 +32,10 @@ Additional Forum Setting in AdminCP
 Submission Dialog
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/submit_dialog_zpsk33rouux.png)
 
+Navigation Links
+![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_nav_zpsimm5h7as.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_nav_zps5czviaku.png)
+
 UserCP - View own submissions
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_submitted_zpsdohnpadr.png)
 
