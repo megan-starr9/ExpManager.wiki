@@ -59,7 +59,7 @@ Submissions go to special section of ModCP for custom granting of EXP
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/all_exp_awarded_zpsukybuw2z.png)
 
 ## Improvements
-**V1** Usernames, ModCP user profile link
+**V1** Usernames, ModCP user profile link - COMPLETE
 
 **V2** Edit Categories, Modify EXP submission, Mod Permission (Group specific)
 
