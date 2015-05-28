@@ -23,13 +23,15 @@ Based on these properties, moderators can approve threads submitted by users to 
 
 ## Screenshots
 
-Plugin Options in AdminCP
+### Admin CP
+Plugin Options
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/settings_zpsrya6jh4q.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/category_management_zpso8tjpmsi.png)
 
-Additional Forum Setting in AdminCP
+Additional Forum Setting
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/admincp_forum_zps28mzesga.png)
 
+### Submission - User side
 Submission Dialog
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/submit_zpsgrqrhi3k.png)
 
@@ -41,6 +43,7 @@ UserCP - View own submissions
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/approved_request_zpssxzqmsrt.png)
 (styles can be set in templates based on submitted/approved/awarded)
 
+### Submission - Mod Side
 ModCP - Approve/Deny Threads
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/mod_approval_zpslot4sdw5.png)
 
@@ -59,8 +62,8 @@ Submissions go to special section of ModCP for custom granting of EXP
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/all_exp_awarded_zpsukybuw2z.png)
 
 ## Improvements
-**V1** Usernames, ModCP user profile link - COMPLETE
+**V1** Usernames, ModCP user profile link, Edit Categories - COMPLETE
 
-**V2** Edit Categories, Modify EXP submission, Mod Permission (Group specific)
+**V2** Modify EXP submission, Mod Permission (Group specific)
 
 **Further on** Better Category management x.x
