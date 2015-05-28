@@ -31,17 +31,18 @@ Additional Forum Setting in AdminCP
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/admincp_forum_zps28mzesga.png)
 
 Submission Dialog
-![](http://i61.photobucket.com/albums/h67/megan_starr9/submit_dialog_zpsk33rouux.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/submit_zpsgrqrhi3k.png)
 
 Navigation Links
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_nav_zpsimm5h7as.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_nav_zps5czviaku.png)
 
 UserCP - View own submissions
-![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_submitted_zpsdohnpadr.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/approved_request_zpssxzqmsrt.png)
+(styles can be set in templates based on submitted/approved/awarded)
 
 ModCP - Approve/Deny Threads
-![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_submitted_zpsmttxyj2j.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/mod_approval_zpslot4sdw5.png)
 
 Thread Number for "Join a Group" was set to 1.  So, when single thread was approved, EXP was awarded
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_granted_zps7a6xejpe.png)
