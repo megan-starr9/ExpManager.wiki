@@ -68,5 +68,3 @@ Submissions go to special section of User Edit in ModCP for custom granting of E
 **V1** Usernames, ModCP user profile link, Edit Categories - COMPLETE
 
 **V2** Modify EXP submission, Mod Permission (Group specific)
-
-**Further on** Better Category management x.x
