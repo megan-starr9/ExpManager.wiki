@@ -58,7 +58,7 @@ Thread Number for "Meet 25 Members" was set to 0.  So EXP cannot be auto-awarded
 When User Submits and Mod Approves, UserCP shows as approved but not granted 
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_approved_zpsmubytoik.png)
 
-Submissions go to special section of ModCP for custom granting of EXP
+Submissions go to special section of User Edit in ModCP for custom granting of EXP
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/mod_profile_link_zpsuptttxxb.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_complicated_exp_award_zpsojp2hdjb.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/auto_exp2_zpsyrng6c5b.png)
