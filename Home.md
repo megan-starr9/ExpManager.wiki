@@ -33,7 +33,7 @@ Additional Forum Setting
 
 ### Submission - User side
 Submission Dialog
-![](http://i61.photobucket.com/albums/h67/megan_starr9/submit_dialog_zpsk33rouux.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/032c7466-2165-46a9-beb1-a198e614a35a_zps21heehpa.png)
 
 CP Link
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_nav_zpsimm5h7as.png)
