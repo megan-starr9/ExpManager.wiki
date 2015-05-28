@@ -48,9 +48,7 @@ Thread Number for "Join a Group" was set to 1.  So, when single thread was appro
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_granted_zps7a6xejpe.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/auto_exp_zpsnp9sjx9n.png)
 
-Add Another Category
-![](http://i61.photobucket.com/albums/h67/megan_starr9/more_diff_cat_zps3tun8gs8.png)
-
+Thread Number for "Meet " was set to 0.  So EXP cannot be auto-awarded!
 When User Submits and Mod Approves, UserCP shows as approved but not granted
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_approved_zpsmubytoik.png)
 
