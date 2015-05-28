@@ -33,13 +33,13 @@ Additional Forum Setting
 
 ### Submission - User side
 Submission Dialog
-![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/submit_zpsgrqrhi3k.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/submit_dialog_zpsk33rouux.png)
 
 CP Link
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_nav_zpsimm5h7as.png)
 
 Submission View
-![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/approved_request_zpssxzqmsrt.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_submitted_zpsdohnpadr.png)
 (styles can be set in templates based on submitted/approved/awarded)
 
 ### Submission - Mod Side
@@ -47,7 +47,7 @@ CP Link
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_nav_zps5czviaku.png)
 
 Approve/Deny Threads
-![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/mod_approval_zpslot4sdw5.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_submitted_zpsmttxyj2j.png)
 
 ### Approval/Awarding Process
 Thread Number for "Join a Group" was set to 1.  So, when single thread was approved, EXP was awarded
