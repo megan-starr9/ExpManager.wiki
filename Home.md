@@ -35,30 +35,34 @@ Additional Forum Setting
 Submission Dialog
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/submit_zpsgrqrhi3k.png)
 
-Navigation Links
+CP Link
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_nav_zpsimm5h7as.png)
-![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_nav_zps5czviaku.png)
 
-UserCP - View own submissions
+Submission View
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/approved_request_zpssxzqmsrt.png)
 (styles can be set in templates based on submitted/approved/awarded)
 
 ### Submission - Mod Side
-ModCP - Approve/Deny Threads
+CP Link
+![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_nav_zps5czviaku.png)
+
+Approve/Deny Threads
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/mod_approval_zpslot4sdw5.png)
 
 Thread Number for "Join a Group" was set to 1.  So, when single thread was approved, EXP was awarded
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_granted_zps7a6xejpe.png)
+(User view)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/auto_exp_zpsnp9sjx9n.png)
 
 Thread Number for "Meet 25 Members" was set to 0.  So EXP cannot be auto-awarded!
-When User Submits and Mod Approves, UserCP shows as approved but not granted
+When User Submits and Mod Approves, UserCP shows as approved but not granted (User View)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_approved_zpsmubytoik.png)
 
 Submissions go to special section of ModCP for custom granting of EXP
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/mod_profile_link_zpsuptttxxb.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_complicated_exp_award_zpsojp2hdjb.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/auto_exp2_zpsyrng6c5b.png)
+(User View)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/all_exp_awarded_zpsukybuw2z.png)
 
 ## Improvements
