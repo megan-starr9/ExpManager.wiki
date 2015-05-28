@@ -24,7 +24,8 @@ Based on these properties, moderators can approve threads submitted by users to 
 ## Screenshots
 
 Plugin Options in AdminCP
-![](http://i61.photobucket.com/albums/h67/megan_starr9/admincp_plugin_zpsf14kscol.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/settings_zpsrya6jh4q.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/category_management_zpso8tjpmsi.png)
 
 Additional Forum Setting in AdminCP
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/admincp_forum_zps28mzesga.png)
