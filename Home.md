@@ -25,7 +25,7 @@ Based on these properties, moderators can approve threads submitted by users to 
 
 ### Admin CP
 Plugin Options
-![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/settings_zpsrya6jh4q.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/new_adminsettings_zpstttreapt.png)
 ![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/category_management_zpso8tjpmsi.png)
 
 Additional Forum Setting
@@ -33,36 +33,25 @@ Additional Forum Setting
 
 ### Submission - User side
 Submission Dialog
-![](http://i61.photobucket.com/albums/h67/megan_starr9/032c7466-2165-46a9-beb1-a198e614a35a_zps21heehpa.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/new_submit_dialog_zpspm2pbsd4.png)
 
-CP Link
-![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_nav_zpsimm5h7as.png)
+Users can also mark previously awarded threads without submitting
+![](http://i61.photobucket.com/albums/h67/megan_starr9/new_mark_dialog_zpsme2r5c1k.png)
 
 Submission View
-![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_submitted_zpsdohnpadr.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/new_usercp_zpsw9wdh9mz.png)
 (styles can be set in templates based on submitted/approved/awarded)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/new_usercp_reqested_zpsr1btburs.png)
+(With request sent to Moderators)
 
 ### Submission - Mod Side
-CP Link
-![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_nav_zps5czviaku.png)
-
 Approve/Deny Threads
-![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_submitted_zpsmttxyj2j.png)
-
-### Approval/Awarding Process
-Thread Number for "Join a Group" was set to 1.  So, when single thread was approved, EXP was awarded
-![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_granted_zps7a6xejpe.png)
-![](http://i61.photobucket.com/albums/h67/megan_starr9/auto_exp_zpsnp9sjx9n.png)
-
-Thread Number for "Meet 25 Members" was set to 0.  So EXP cannot be auto-awarded!
-When User Submits and Mod Approves, UserCP shows as approved but not granted 
-![](http://i61.photobucket.com/albums/h67/megan_starr9/usercp_approved_zpsmubytoik.png)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/new_modcp_zpsnbnrcbai.png)
 
 Submissions go to special section of User Edit in ModCP for custom granting of EXP
-![](http://i61.photobucket.com/albums/h67/megan_starr9/mod_profile_link_zpsuptttxxb.png)
-![](http://i61.photobucket.com/albums/h67/megan_starr9/modcp_complicated_exp_award_zpsojp2hdjb.png)
-![](http://i61.photobucket.com/albums/h67/megan_starr9/auto_exp2_zpsyrng6c5b.png)
-![](http://i61.photobucket.com/albums/h67/megan_starr9/all_exp_awarded_zpsukybuw2z.png)
+(Occurs when Auto-award is turned off globally or if number of threads is not set for a Category)
+![](http://i61.photobucket.com/albums/h67/megan_starr9/plugins/new_modcp_userspecific_zpsnrhzvptm.png)
+All of a user's submissions can also be viewed from this screen
 
 ## Improvements
 **V1** Usernames, ModCP user profile link, Edit Categories - COMPLETE
